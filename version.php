@@ -24,8 +24,14 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2025041900;
-$plugin->requires  = 2014050800;
+$plugin->version   = 2026112100;
+// PATCH (2026-11): minimum raised from 2014050800 (Moodle 2.7) to 2024042200
+// (Moodle 4.4), the oldest version that can upgrade to 5.3. The patched code uses
+// APIs that do not exist in 2.7. Lower this only after testing on older versions.
+$plugin->requires  = 2024042200;
+// PATCH (2026-11): declares the tested branch range (4.4 to 5.3).
+$plugin->supported = [404, 503];
 $plugin->component = 'block_lesson_essay_feedback';
 $plugin->maturity = MATURITY_STABLE;
-$plugin->release = '5.0';
+// PATCH (2026-11): release label updated (was '5.0').
+$plugin->release = '5.1';

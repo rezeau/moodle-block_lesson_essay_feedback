@@ -22,7 +22,9 @@
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-$string['clicktosee'] = 'Click to display Teacher\'s comments and your score for {$a->nbessaysinlesson} {$a->essay} in Lesson &quot;{$a->lessonname}&quot;';
+// PATCH (2026-11): &quot; replaced with plain quotes. The string is now used in a
+// title attribute that html_writer escapes, so the entities would have shown literally.
+$string['clicktosee'] = 'Click to display Teacher\'s comments and your score for {$a->nbessaysinlesson} {$a->essay} in Lesson "{$a->lessonname}"';
 $string['essayprompt'] = 'Essay #{$a} prompt:';
 $string['finish'] = 'Finish {$a}';
 $string['graderscomments'] = 'Teacher\'s comments and score:';
@@ -32,5 +34,7 @@ $string['lesson_essay_feedback:addinstance'] = 'Add a new lesson_essay_feedback 
 $string['lesson_essay_feedback:myaddinstance'] = 'Add a new lesson_essay_feedback block to the My Moodle page';
 $string['newgrade'] = 'Your grade for the lesson has been changed to {$a}&#37;';
 $string['pluginname'] = 'Lesson essays feedback';
+// PATCH (2026-11): new string for the privacy null provider (classes/privacy/provider.php).
+$string['privacy:metadata'] = 'The Lesson essays feedback block does not store any personal data. It only displays essay attempts, comments and grades stored by the Lesson activity.';
 $string['score'] = 'You have received {$a->earned} out of {$a->outof} for this essay question.';
 $string['yourresponse'] = 'Your response:';

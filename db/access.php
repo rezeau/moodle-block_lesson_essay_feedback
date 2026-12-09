@@ -15,10 +15,14 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Glossary random block caps.
+ * Capability definitions for the Lesson essay feedback block.
+ *
+ * PATCH (2026-11): docblock title corrected (it said "Glossary random block caps",
+ * copied from another plugin) and the broken "Rézeau" character fixed. The
+ * capabilities themselves are unchanged.
  *
  * @package    block_lesson_essay_feedback
- * @copyright  Joseph R�zeau <moodle@rezeau.org>
+ * @copyright  Joseph Rézeau <moodle@rezeau.org>
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
